@@ -1,0 +1,14 @@
+Bonjour Mr c'est Moustapha Diouf un apprenant de la promo6 en DBE . 
+Nous sommes ravis de vous rendre contre sur ce travail que vous nous avez léguer le cours passé .
+Dans notre projet qui se nomme tapha qui nous permet de conserver une application en flutter .
+Ce dernier est un framework Dart qui nous qui cree des applications mobile et web.Donc pour aller vite nous 
+allons aborder des point trés utiles , Ce projet est visé de creer une application . Dans une application 
+c'est recurrent de rencontrer des Widgets reuitilisables qui est une répetition qui peut rendre notre projet
+faible et non fiable. Pour réparer ce soucis nous avons proposé d'encapsuler ces widgets dans un 
+componnen(je m'excsue de l'orthographe) qui va nous permettre de ne pas ecrire un code trop surchargé.
+On peut avoir comme widget répétitif le drawer() qui permet d'avioir un Menu dans notre application.
+Voila l'intéret du travail c'est comme le modele MVC qui permet de structurer le code pour qu'ol soit trés 
+explicite.On a crée plusieurs pages en créant des variables static et en lui affectant des instances .
+C'est ces variables qu'on va réuitiliser pour gagner beaucoup d'espaces . Bon pour ne pas beaucoup 
+detaillés on aimerait mettre en fin ce contre-rendu en vous disant bonne réception de ce travail .
+Merci!!!!.
